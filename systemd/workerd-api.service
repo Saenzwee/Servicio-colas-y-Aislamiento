@@ -1,0 +1,35 @@
+[Unit]
+Description=Worker Daemon HTTP REST API
+After=network.target
+
+[Service]
+Type=simple
+User=workerd
+Group=workerd
+
+WorkingDirectory=/opt/workerd/src
+
+EnvironmentFile=/etc/workerd/workerd.env
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+
+ExecStart=/opt/workerd/venv/bin/python /opt/workerd/src/app.py
+
+Restart=always
+RestartSec=3
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+ReadWritePaths=/var/lib/workerd
+ReadWritePaths=/var/log/workerd
+
+UMask=0077
+
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

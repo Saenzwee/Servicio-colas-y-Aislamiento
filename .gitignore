@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Bases de datos
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Archivos de ejecución
+logs/
+results/
+*.log
+
+# Respaldos
+*.backup
+*.bak
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+
+# Evidencia completa de carga local
+/tests/resultados_carga.json

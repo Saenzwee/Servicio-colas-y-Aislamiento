@@ -1,0 +1,243 @@
+{
+  "prueba": "Carga concurrente del Worker Daemon",
+  "origen": "tests/resumen_carga.json",
+  "resumen": {
+    "solicitudes": 20,
+    "registrados": 20,
+    "completados": 20,
+    "fallidos": 0,
+    "sin_finalizar": 0,
+    "tiempo_registro_segundos": 1.327,
+    "tiempo_total_observado_segundos": 14.723,
+    "latencia_promedio_ms": 592.493,
+    "latencia_minima_ms": 182.393,
+    "latencia_maxima_ms": 1224.578,
+    "latencia_mediana_ms": 526.809,
+    "rendimiento_trabajos_segundo": 1.358,
+    "ejecucion_promedio_ms": 136.382,
+    "cpu_promedio_ms": 53.587,
+    "memoria_pico_kib": 17192
+  },
+  "trabajos": [
+    {
+      "id": 34,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 113.821,
+      "cpu_time_ms": 46.888,
+      "memory_peak_kb": 17020,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 31,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 107.485,
+      "cpu_time_ms": 36.226,
+      "memory_peak_kb": 17020,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 30,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 110.763,
+      "cpu_time_ms": 31.917,
+      "memory_peak_kb": 16960,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 32,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 133.209,
+      "cpu_time_ms": 31.652,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 49,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 174.724,
+      "cpu_time_ms": 38.051,
+      "memory_peak_kb": 17076,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 35,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 283.959,
+      "cpu_time_ms": 73.567,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 33,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 100.729,
+      "cpu_time_ms": 34.633,
+      "memory_peak_kb": 17072,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 45,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 225.49,
+      "cpu_time_ms": 71.804,
+      "memory_peak_kb": 17192,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 44,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 103.693,
+      "cpu_time_ms": 49.441,
+      "memory_peak_kb": 17076,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 39,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 184.012,
+      "cpu_time_ms": 133.476,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 37,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 209.245,
+      "cpu_time_ms": 100.966,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 36,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 101.016,
+      "cpu_time_ms": 40.227,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 47,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 135.181,
+      "cpu_time_ms": 43.85,
+      "memory_peak_kb": 17192,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 48,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 101.408,
+      "cpu_time_ms": 60.025,
+      "memory_peak_kb": 17192,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 38,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 101.231,
+      "cpu_time_ms": 70.185,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 42,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 102.682,
+      "cpu_time_ms": 48.694,
+      "memory_peak_kb": 17076,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 46,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 109.909,
+      "cpu_time_ms": 33.845,
+      "memory_peak_kb": 17192,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 41,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 108.079,
+      "cpu_time_ms": 22.984,
+      "memory_peak_kb": 17020,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 40,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 106.714,
+      "cpu_time_ms": 50.484,
+      "memory_peak_kb": 17136,
+      "exit_code": 0,
+      "termination_signal": null
+    },
+    {
+      "id": 43,
+      "priority": 5,
+      "attempts": 1,
+      "max_attempts": 3,
+      "execution_time_ms": 114.3,
+      "cpu_time_ms": 52.826,
+      "memory_peak_kb": 17076,
+      "exit_code": 0,
+      "termination_signal": null
+    }
+  ]
+}

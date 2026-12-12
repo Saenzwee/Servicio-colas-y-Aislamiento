@@ -1,0 +1,967 @@
+{
+  "archivo_origen": "G11_Worker_Concurrente.json",
+  "sha256_origen": "98815bb69bc27e335423e7bb89d963383b54bccd2d50156d5768d2bf0c4bbb5e",
+  "datos": {
+    "resumen": {
+      "solicitudes": 50,
+      "exitosas": 50,
+      "errores": 0,
+      "duracion_total_ms": 38641.5,
+      "rendimiento_trabajos_segundo": 1.2939456284046944,
+      "registro_ms": {
+        "muestras": 50,
+        "promedio": 3710.1080000019074,
+        "minimo": 302.39999997615814,
+        "maximo": 7770.700000047684,
+        "p95": 7631.300000071526
+      },
+      "latencia_total_ms": {
+        "muestras": 50,
+        "promedio": 22071.299999992847,
+        "minimo": 7678.800000071526,
+        "maximo": 38619.60000002384,
+        "p95": 37571.60000002384
+      },
+      "consultas_por_trabajo": {
+        "muestras": 50,
+        "promedio": 5.94,
+        "minimo": 1,
+        "maximo": 20,
+        "p95": 18
+      },
+      "cpu_ms": {
+        "muestras": 50,
+        "promedio": 105.80431999999998,
+        "minimo": 30.163,
+        "maximo": 289.11,
+        "p95": 178.14
+      },
+      "ejecucion_ms": {
+        "muestras": 50,
+        "promedio": 271.92659999999995,
+        "minimo": 101.294,
+        "maximo": 678.4,
+        "p95": 496.716
+      },
+      "ram_mib": {
+        "muestras": 50,
+        "promedio": 16.27984375,
+        "minimo": 16.12890625,
+        "maximo": 16.296875,
+        "p95": 16.296875
+      },
+      "intentos": {
+        "muestras": 50,
+        "promedio": 1,
+        "minimo": 1,
+        "maximo": 1,
+        "p95": 1
+      },
+      "primer_job_id": 223,
+      "ultimo_job_id": 272,
+      "trabajos_unicos": 50
+    },
+    "resultados": [
+      {
+        "prueba": 1,
+        "job_id": 223,
+        "registros": 1655,
+        "registro_ms": 302.39999997615814,
+        "total_ms": 7971.299999952316,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 178.14,
+          "execution_time_ms": 487.806,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16628,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 2,
+        "job_id": 224,
+        "registros": 1655,
+        "registro_ms": 370.40000009536743,
+        "total_ms": 7678.800000071526,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 74.317,
+          "execution_time_ms": 213.192,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 3,
+        "job_id": 228,
+        "registros": 1655,
+        "registro_ms": 481.2999999523163,
+        "total_ms": 9349,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 140.87,
+          "execution_time_ms": 364.525,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 4,
+        "job_id": 225,
+        "registros": 1655,
+        "registro_ms": 402.2000000476837,
+        "total_ms": 9031.100000023842,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 100.511,
+          "execution_time_ms": 268.389,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 5,
+        "job_id": 227,
+        "registros": 1655,
+        "registro_ms": 438.3000000715256,
+        "total_ms": 8864.200000047684,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 122.643,
+          "execution_time_ms": 337.117,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 6,
+        "job_id": 226,
+        "registros": 1655,
+        "registro_ms": 420.7999999523163,
+        "total_ms": 9136.199999928474,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 136.633,
+          "execution_time_ms": 365.861,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 7,
+        "job_id": 229,
+        "registros": 1655,
+        "registro_ms": 530.3999999761581,
+        "total_ms": 9294,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 160.745,
+          "execution_time_ms": 496.716,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 8,
+        "job_id": 230,
+        "registros": 1655,
+        "registro_ms": 665.8999999761581,
+        "total_ms": 9322.299999952316,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 67.591,
+          "execution_time_ms": 218.581,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 9,
+        "job_id": 231,
+        "registros": 1655,
+        "registro_ms": 864.8000000715256,
+        "total_ms": 9739.200000047684,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 175.401,
+          "execution_time_ms": 459.417,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 10,
+        "job_id": 232,
+        "registros": 1655,
+        "registro_ms": 1239.1999999284744,
+        "total_ms": 10127.5,
+        "consultas": 1,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 61.674,
+          "execution_time_ms": 250.535,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 11,
+        "job_id": 233,
+        "registros": 1655,
+        "registro_ms": 1419.7999999523163,
+        "total_ms": 13455.799999952316,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 138.993,
+          "execution_time_ms": 306.676,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16632,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 12,
+        "job_id": 237,
+        "registros": 1655,
+        "registro_ms": 1871.7000000476837,
+        "total_ms": 14188.600000023842,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 48.392,
+          "execution_time_ms": 104.689,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 13,
+        "job_id": 238,
+        "registros": 1655,
+        "registro_ms": 2037.2000000476837,
+        "total_ms": 14457.5,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 163.581,
+          "execution_time_ms": 388.587,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 14,
+        "job_id": 234,
+        "registros": 1655,
+        "registro_ms": 1502.8999999761581,
+        "total_ms": 13623.399999976158,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 97.715,
+          "execution_time_ms": 206.598,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 15,
+        "job_id": 235,
+        "registros": 1655,
+        "registro_ms": 1621.6999999284744,
+        "total_ms": 13732.699999928474,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 68.508,
+          "execution_time_ms": 208.976,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 16,
+        "job_id": 236,
+        "registros": 1655,
+        "registro_ms": 1740.7999999523163,
+        "total_ms": 14195,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 82.624,
+          "execution_time_ms": 204.467,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 17,
+        "job_id": 250,
+        "registros": 1655,
+        "registro_ms": 4007,
+        "total_ms": 24727.200000047684,
+        "consultas": 5,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 91.294,
+          "execution_time_ms": 344.29,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 18,
+        "job_id": 239,
+        "registros": 1655,
+        "registro_ms": 2110.7999999523163,
+        "total_ms": 14972,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 66.201,
+          "execution_time_ms": 109.367,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 19,
+        "job_id": 240,
+        "registros": 1655,
+        "registro_ms": 2195.9000000953674,
+        "total_ms": 14768.5,
+        "consultas": 2,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 73.23,
+          "execution_time_ms": 205.05,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 20,
+        "job_id": 241,
+        "registros": 1655,
+        "registro_ms": 2378.0999999046326,
+        "total_ms": 18204.299999952316,
+        "consultas": 3,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 135.798,
+          "execution_time_ms": 328.07,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 21,
+        "job_id": 242,
+        "registros": 1655,
+        "registro_ms": 2902.2999999523163,
+        "total_ms": 18794,
+        "consultas": 3,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 76.14,
+          "execution_time_ms": 205.416,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16624,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 22,
+        "job_id": 243,
+        "registros": 1655,
+        "registro_ms": 3049.8000000715256,
+        "total_ms": 18449.899999976158,
+        "consultas": 3,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 96.979,
+          "execution_time_ms": 204.129,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 23,
+        "job_id": 244,
+        "registros": 1655,
+        "registro_ms": 3156.399999976158,
+        "total_ms": 18539.600000023842,
+        "consultas": 3,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 137.607,
+          "execution_time_ms": 335.962,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 24,
+        "job_id": 246,
+        "registros": 1655,
+        "registro_ms": 3426.7999999523163,
+        "total_ms": 21889.399999976158,
+        "consultas": 4,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 120.16,
+          "execution_time_ms": 323.73,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 25,
+        "job_id": 245,
+        "registros": 1655,
+        "registro_ms": 3252.100000023842,
+        "total_ms": 18686.899999976158,
+        "consultas": 3,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 143.385,
+          "execution_time_ms": 380.344,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 26,
+        "job_id": 247,
+        "registros": 1655,
+        "registro_ms": 3520.5,
+        "total_ms": 22531.699999928474,
+        "consultas": 4,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 88.842,
+          "execution_time_ms": 258.442,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 27,
+        "job_id": 248,
+        "registros": 1655,
+        "registro_ms": 3746.399999976158,
+        "total_ms": 21848.399999976158,
+        "consultas": 4,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 140.929,
+          "execution_time_ms": 329.779,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 28,
+        "job_id": 249,
+        "registros": 1655,
+        "registro_ms": 3811.6999999284744,
+        "total_ms": 22298.199999928474,
+        "consultas": 4,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 289.11,
+          "execution_time_ms": 678.4,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 29,
+        "job_id": 251,
+        "registros": 1655,
+        "registro_ms": 4126.599999904633,
+        "total_ms": 24011.699999928474,
+        "consultas": 5,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 112.169,
+          "execution_time_ms": 307.787,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 30,
+        "job_id": 253,
+        "registros": 1655,
+        "registro_ms": 4684.300000071526,
+        "total_ms": 24441,
+        "consultas": 5,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 46.42,
+          "execution_time_ms": 101.294,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 31,
+        "job_id": 252,
+        "registros": 1655,
+        "registro_ms": 4388.600000023842,
+        "total_ms": 25036.800000071526,
+        "consultas": 5,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 74.466,
+          "execution_time_ms": 113.093,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 32,
+        "job_id": 258,
+        "registros": 1655,
+        "registro_ms": 5211.200000047684,
+        "total_ms": 28875.600000023842,
+        "consultas": 7,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 62.499,
+          "execution_time_ms": 223.265,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 33,
+        "job_id": 254,
+        "registros": 1655,
+        "registro_ms": 4877.600000023842,
+        "total_ms": 27216.100000023842,
+        "consultas": 6,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 76.268,
+          "execution_time_ms": 215.545,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 34,
+        "job_id": 255,
+        "registros": 1655,
+        "registro_ms": 4981.600000023842,
+        "total_ms": 26546.200000047684,
+        "consultas": 6,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 30.163,
+          "execution_time_ms": 106.208,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 35,
+        "job_id": 256,
+        "registros": 1655,
+        "registro_ms": 5045.799999952316,
+        "total_ms": 28651.199999928474,
+        "consultas": 7,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 197.425,
+          "execution_time_ms": 555.018,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16516,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 36,
+        "job_id": 257,
+        "registros": 1655,
+        "registro_ms": 5188.5,
+        "total_ms": 28377.199999928474,
+        "consultas": 7,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 88.658,
+          "execution_time_ms": 221.707,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 37,
+        "job_id": 259,
+        "registros": 1655,
+        "registro_ms": 5386.200000047684,
+        "total_ms": 29631.5,
+        "consultas": 7,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 85.65,
+          "execution_time_ms": 215.662,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 38,
+        "job_id": 261,
+        "registros": 1655,
+        "registro_ms": 6030.399999976158,
+        "total_ms": 31058.799999952316,
+        "consultas": 9,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 134.923,
+          "execution_time_ms": 220.326,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 39,
+        "job_id": 265,
+        "registros": 1655,
+        "registro_ms": 6523.5,
+        "total_ms": 33963,
+        "consultas": 13,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 98.134,
+          "execution_time_ms": 224.325,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 40,
+        "job_id": 260,
+        "registros": 1655,
+        "registro_ms": 5886.5,
+        "total_ms": 30183.300000071526,
+        "consultas": 8,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 82.484,
+          "execution_time_ms": 221.566,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 41,
+        "job_id": 262,
+        "registros": 1655,
+        "registro_ms": 6243.800000071526,
+        "total_ms": 30703.400000095367,
+        "consultas": 9,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 117.379,
+          "execution_time_ms": 223.508,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 42,
+        "job_id": 263,
+        "registros": 1655,
+        "registro_ms": 6302.399999976158,
+        "total_ms": 32576.899999976158,
+        "consultas": 11,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 93.457,
+          "execution_time_ms": 320.909,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 43,
+        "job_id": 264,
+        "registros": 1655,
+        "registro_ms": 6447.099999904633,
+        "total_ms": 33464.09999990463,
+        "consultas": 12,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 117.793,
+          "execution_time_ms": 224.261,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 44,
+        "job_id": 266,
+        "registros": 1655,
+        "registro_ms": 6591.899999976158,
+        "total_ms": 35240.299999952316,
+        "consultas": 14,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 91.764,
+          "execution_time_ms": 235.99,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 45,
+        "job_id": 268,
+        "registros": 1655,
+        "registro_ms": 6917.400000095367,
+        "total_ms": 36549.10000002384,
+        "consultas": 15,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 77.427,
+          "execution_time_ms": 215.772,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 46,
+        "job_id": 267,
+        "registros": 1655,
+        "registro_ms": 6720.399999976158,
+        "total_ms": 35707.299999952316,
+        "consultas": 15,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 143.049,
+          "execution_time_ms": 340.559,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 47,
+        "job_id": 269,
+        "registros": 1655,
+        "registro_ms": 7368.400000095367,
+        "total_ms": 36886.5,
+        "consultas": 17,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 66.21,
+          "execution_time_ms": 108.333,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 48,
+        "job_id": 270,
+        "registros": 1655,
+        "registro_ms": 7631.300000071526,
+        "total_ms": 37571.60000002384,
+        "consultas": 18,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 70.795,
+          "execution_time_ms": 303.161,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16688,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 49,
+        "job_id": 271,
+        "registros": 1655,
+        "registro_ms": 7713.600000023842,
+        "total_ms": 38377.10000002384,
+        "consultas": 19,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 76.162,
+          "execution_time_ms": 205.814,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      },
+      {
+        "prueba": 50,
+        "job_id": 272,
+        "registros": 1655,
+        "registro_ms": 7770.700000047684,
+        "total_ms": 38619.60000002384,
+        "consultas": 20,
+        "equivalente": true,
+        "metricas": {
+          "attempts": 1,
+          "cpu_time_ms": 68.908,
+          "execution_time_ms": 107.116,
+          "exit_code": 0,
+          "max_attempts": 3,
+          "memory_peak_kb": 16636,
+          "termination_signal": null
+        }
+      }
+    ]
+  }
+}

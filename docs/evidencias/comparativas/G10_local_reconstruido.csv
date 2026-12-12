@@ -1,0 +1,3 @@
+modalidad,solicitudes,duracion_lote_ms,latencia_promedio_ms,latencia_p95_ms,procedencia
+Secuencial,50,803.5,16.058,23.2,Registro previo de resultados
+Concurrente,50,681.6,440.334,673,Registro previo de resultados
