@@ -535,3 +535,9 @@ y la separacion de trabajos entre clientes.
 Repositorio oficial del proyecto P3:
 
 https://github.com/Saenzwee/Servicio-colas-y-Aislamiento
+
+## Documentación y sustentación final
+
+- [Informe técnico final del Proyecto P3 (PDF)](docs/Informe_Tecnico.pdf)
+- [Diapositivas de sustentación (PPTX)](slides/P3_Worker_Daemon.pptx)
+
